@@ -20,7 +20,7 @@ OpenSubmit besteht aus zwei Teilen, dem Webinterface, welches der Verwaltung der
 OpenSubmit-Exec-GI
 ^^^^^^^^^^^^^^^^^^
 
-„Das automatisierte Testen wird in OpenSubmit von einem Python 3-Skript durchgeführt, welches für jede Aufgabe neu erstellt werden muss. Was dieses Skript tut, ist Ihnen überlassen - am Ende benötigt OpenSubmit nur einen Hinweis auf das Ergebnis. Allgemeine Aufgaben wie das Kompilieren und Ausführen von Code werden von Hilfsfunktionen unterstützt, die Sie in diesem Skript verwenden können.“ [#FN1]_
+„Das automatisierte Testen wird in OpenSubmit von einem Python 3-Skript durchgeführt, welches für jede Aufgabe neu erstellt werden muss. Was dieses Skript tut, ist Ihnen überlassen - am Ende benötigt OpenSubmit nur einen Hinweis auf das Ergebnis. Allgemeine Aufgaben wie das Kompilieren und Ausführen von Code werden von Hilfsfunktionen unterstützt, die Sie in diesem Skript verwenden können.“
 
 OpenSubmit-Exec gibt dem Anwender also viel Freiheit, aber ggf. auch viel Arbeit. Gerade für den Einstieg in OpenSubmit und den Aufbau erster Aufgaben kann dies eine große Hürde darstellen. Da für die Lehrveranstaltungen Grundlagen der Informatik/Informatik I und II bereits die Programmiersprache auf C++ begrenzt ist und die Aufgaben überwiegend als Übung und somit ohne strenge Bewertung gegeben werden, kann die Aufgabe des Validators aber eingegrenzt werden.
 
