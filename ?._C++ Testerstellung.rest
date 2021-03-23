@@ -1,0 +1,97 @@
+C++ Configuration
+###################
+
+Für den Vergleichstest ...
+
+
+
+Input
+******
+
+**TEST_CASE_* =**
+
+**$RANDOM(*,*)**
+
+**$CHOOSE(*,*)**
+
+Als Test-Case wird der Input für die Programmausführung beschrieben. Jeder einzelne Test-Case startet das Programm erneut mit den gegebenen Werten, sowohl als Parameter, als auch als Terminalinput.
+
+.. note::
+    Im folgenden wird als Beispiel eine Musterlösung einer möglichen Aufgabe gezeigt. Die Aufgabenstellung lautet:
+
+..
+
+    | Schreiben Sie ein Programm, welches zu einer eingegebenen
+    | Dezimalzahl (max 512) deren Binärdarstellung berechnet.
+    | 
+    | Beispiel:
+    	| 	Eingabe: 11
+    	| 	Ausgabe: 10011
+
+
+Es soll eine eingegebene Dezimalzahl in eine Binärzahl umgewandelt werden. Der Testcase gibt die jeweilige Eingabe vor.
+
+    .. code-block:: cpp
+    
+        // [CONFIG]
+        // TEST_CASE_1 = 1
+        // TEST_CASE_2 = 13
+        // TEST_CASE_3 = $RANDOM(1,128)
+        // TEST_CASE_4 = $RANDOM(128,256)
+        // ;EOF
+        
+        #include <iostream>
+        using namespace std;
+        int main(){
+        	int zahl, bin=0, anz_stellen=1;
+        	cin >> zahl;
+        	while (zahl){
+        		if (zahl%2==1)
+        			bin += anz_stellen;
+        		anz_stellen*=10;
+        		zahl/=2;
+        	}
+        	cout << bin << endl;
+        	return 0;
+        }
+    
+
+
+
+Vergleich
+***********
+
+
+
+Weitere Einstellungen
+************************
+
+
+
+# General Settings
+				submission_filename = 
+				forbid_loops = FALSE
+				allow_libraries =
+				
+			# Settings for the test creation		
+				hide_input = FALSE
+				input_time = 0.01
+				test_1 = 
+				
+			# Settings for output comparison:
+				replace_text_1 = 
+				compare_whitespaces = FALSE
+				compare_case_insensitive = FALSE
+				compare_only_numbers = FALSE
+				
+				skip_first_lines = FALSE
+				skip_lines = FALSE
+				skip_words = FALSE
+				skip_chars = FALSE
+				
+				random_line_order = FALSE
+				random_word_order = FALSE
+				random_char_order = FALSE
+				
+				compare_line_by_line = FALSE
+				compare_word_by_word = FALSE
