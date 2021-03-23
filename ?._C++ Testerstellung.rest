@@ -1,12 +1,45 @@
-C++ Configuration
+C++ Konfiguration
 ###################
 
-Für den Vergleichstest ...
+Die C++ Konfugration kann direkt in einer C++ Datei als kommentar geschrieben werden. Dies erspart eine aufwendige Erstellung zusätzlicher Dateien. Die Test-Konfiguration wird mit **[CONFIG]** eingeleitet und mit **;EOF** beendet. In ihr können sowohl die einzelnen Testfälle (also die Testeingabe) erstellt werden, als auch weitere Einstellungen zum Test, bzw. Vergleich der Ausgaben getätigt werden.
+
+* Allgemeine Einstellungen:
+    * SUBMISSION_FILENAME =
+    * :ref:`a <SUBMISSION_FILENAME>`
+    * FORBID_LOOPS = FALSE
+    * ALLOW_LIBRARIES =
+* Testfälle / Eingabe:
+    * TEST_CASE_x =
+    * INPUT_TIME = 0.01
+* Vergleich der Ausgabe
+    * HIDE_INPUT = FALSE
+    * REPLACE_TEXT_x =
+    * COMPARE_WHITESPACES = FALSE
+    * COMPARE_CASE_INSENSITIVE = FALSE
+    * COMPARE_ONLY_NUMBERS = FALSE
+    * SKIP_FIRST_LINES = FALSE
+    * SKIP_LINES = FALSE
+    * SKIP_WORDS = FALSE
+    * SKIP_CHARS = FALSE
+    * RANDOM_LINE_ORDER = FALSE
+    * RANDOM_WORD_ORDER = FALSE
+    * RANDOM_CHAR_ORDER = FALSE
+    * COMPARE_LINE_BY_LINE = FALSE
+    * COMPARE_WORD_BY_WORD = FALSE
+
+
+Allgemeine Einstellungen
+=========================
+
+SUBMISSION_FILENAME
+---------------------
 
 
 
-Input
-******
+
+
+Testfälle erstellen
+********************
 
 **TEST_CASE_* =**
 
@@ -14,10 +47,7 @@ Input
 
 **$CHOOSE(*,*)**
 
-Als Test-Case wird der Input für die Programmausführung beschrieben. Jeder einzelne Test-Case startet das Programm erneut mit den gegebenen Werten, sowohl als Parameter, als auch als Terminalinput.
-
-.. note::
-    Im folgenden wird als Beispiel eine Musterlösung einer möglichen Aufgabe gezeigt. Die Aufgabenstellung lautet:
+Als Test-Case wird der Input für die Programmausführung beschrieben. Jeder einzelne Test-Case startet das Programm erneut mit den gegebenen Werten, sowohl als Parameter, als auch als Terminalinput. Im folgenden wird als Beispiel eine Musterlösung einer möglichen Aufgabe gezeigt. Die Aufgabenstellung lautet:
 
 ..
 
@@ -68,30 +98,3 @@ Weitere Einstellungen
 
 
 
-# General Settings
-				submission_filename = 
-				forbid_loops = FALSE
-				allow_libraries =
-				
-			# Settings for the test creation		
-				hide_input = FALSE
-				input_time = 0.01
-				test_1 = 
-				
-			# Settings for output comparison:
-				replace_text_1 = 
-				compare_whitespaces = FALSE
-				compare_case_insensitive = FALSE
-				compare_only_numbers = FALSE
-				
-				skip_first_lines = FALSE
-				skip_lines = FALSE
-				skip_words = FALSE
-				skip_chars = FALSE
-				
-				random_line_order = FALSE
-				random_word_order = FALSE
-				random_char_order = FALSE
-				
-				compare_line_by_line = FALSE
-				compare_word_by_word = FALSE
