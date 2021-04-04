@@ -1,12 +1,22 @@
-Home_
+`Home <home.rest>`_
 
-- Installation_
+`Installation <installation.rest>`_
 
-- Nutzung_
+    `Konfig <konfig.rest>`_
 
- - Konzept_
+    `Docker <docker.rest>`_
 
- - C++ Konfiguration
+`Bedienung <bedienung.rest>`_
 
-.. _Home: Home.rst
-.. _Installation: 1. Installation.rst
+    `Konzept <konzept.rest>`_
+
+    `Lokale Tests <lokale_tests.rest>`_
+
+    `C++ Konfig <cpp_konfig.rest>`_
+
+    `Testfeedback <feedback.rest>`_
+
+    `Beispiele <beispiele.rest>`_
+
+`Entwicklung <entwicklung.rest>`_
+
