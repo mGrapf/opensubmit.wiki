@@ -4,8 +4,7 @@ C++ Konfiguration
 Die C++ Konfugration kann direkt in einer C++ Datei als kommentar geschrieben werden. Dies erspart eine aufwendige Erstellung zusätzlicher Dateien. Die Test-Konfiguration wird mit **[CONFIG]** eingeleitet und mit **;EOF** beendet. In ihr können sowohl die einzelnen Testfälle (also die Testeingabe) erstellt werden, als auch weitere Einstellungen zum Test, bzw. Vergleich der Ausgaben getätigt werden.
 
 * Allgemeine Einstellungen:
-    * SUBMISSION_FILENAME =
-    * :ref:`a <SUBMISSION_FILENAME>`
+    * `SUBMISSION_FILENAME`_ =
     * FORBID_LOOPS = FALSE
     * ALLOW_LIBRARIES =
 * Testfälle / Eingabe:
