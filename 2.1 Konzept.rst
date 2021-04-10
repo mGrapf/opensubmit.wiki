@@ -1,3 +1,23 @@
+
+„Das automatisierte Testen wird in OpenSubmit von einem Python 3-Skript durchgeführt, welches für jede Aufgabe neu erstellt werden muss. Was dieses Skript tut, ist Ihnen überlassen - am Ende benötigt OpenSubmit nur einen Hinweis auf das Ergebnis. Allgemeine Aufgaben wie das Kompilieren und Ausführen von Code werden von Hilfsfunktionen unterstützt, die Sie in diesem Skript verwenden können.“ [#FN1]_
+
+
+OpenSubmit-Exec-GI
+^^^^^^^^^^^^^^^^^^
+
+
+
+OpenSubmit-Exec gibt dem Anwender also viel Freiheit, aber ggf. auch viel Arbeit. Gerade für den Einstieg in OpenSubmit und den Aufbau erster Aufgaben kann dies eine große Hürde darstellen. Da für die Lehrveranstaltungen Grundlagen der Informatik/Informatik I und II bereits die Programmiersprache auf C++ begrenzt ist und die Aufgaben überwiegend als Übung und somit ohne strenge Bewertung gegeben werden, kann die Aufgabe des Validators aber eingegrenzt werden.
+
+Deshalb wurde, um das Erstellen von Aufgaben zu vereinfachen und zu beschleunigen, ein einzelnes und universell einsetzbares Validator-Skript geschrieben und in OpenSubmit-Exec integriert. Dieser kann den abgegebenem Beispielcode mit einer Beispieldatei vergleichen. Eine Aufgabe kann somit ohne spezifischem Python-Skript erstellt werden. Gerade für Tutoren ohne Python-Kenntnisse wird dadurch die Aufgabenerstellung stark erleichtert. Die Option der spezifische Aufgabenerstellung mit Validatorskript bleibt aber weiterhin gegeben.
+
+Der neue Validator mit integriertem Vergleichsskript wurde für die Lehrveranstaltung Grundlagen Informatik entwickelt und wird entsprechend OpenSubmit-Exec-GI genannt. Das Erstellen von Aufgaben kann durch diesen stark vereinfacht werden. Allerdings gestaltet sich entsprechend auch die Bedienung etwas anders.
+
+
+
+
+
+
 Die C++ Konfugration kann direkt in einer C++ Datei als kommentar geschrieben werden. Dies erspart eine aufwendige Erstellung zusätzlicher Dateien. Die Test-Konfiguration wird mit **[CONFIG]** eingeleitet und mit **;EOF** beendet. In ihr können sowohl die einzelnen Testfälle (also die Testeingabe) erstellt werden, als auch weitere Einstellungen zum Test, bzw. Vergleich der Ausgaben getätigt werden. In der folgenden Beschreibung werden mit einem kleinen x beliebige Werte beschrieben. Die Angaben nach dem = geben die Default-Werte an, wobei alle binären Einstellungen mit einem True aktiviert werden können.
 
 * Allgemeine Einstellungen:
@@ -173,5 +193,7 @@ Ehemals: " group_words"
 Werden Wörter gruppiert, so werden folgende Zeichenoptionen nur den entsprechenden Wörtern zugeordnet. Die Gruppierung ist, wie bei Zeilen, beim Überspringen von Wörtern, oder bei zufälliger Reihenfolge von Wörtern, automatisch aktiv.
 
 
-
+Literatur
+^^^^^^^^^
+.. [#FN1] http://docs.open-submit.org/en/latest/teacher.html#automated-testing-of-submissions
 
