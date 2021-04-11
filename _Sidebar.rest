@@ -5,22 +5,22 @@
 
 ---------------
 
-`Home <https://github.com/mGrapf/opensubmit/wiki>`_
+- `Home <https://github.com/mGrapf/opensubmit/wiki>`_
 
-`Installation <https://github.com/mGrapf/opensubmit/wiki/Installation>`_
+- `Installation <https://github.com/mGrapf/opensubmit/wiki/Installation>`_
 
-- `Executor <https://github.com/mGrapf/opensubmit/wiki/Installation#installation-des-executors>`_
+   `Executor <https://github.com/mGrapf/opensubmit/wiki/Installation#installation-des-executors>`_
 
-- `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Installation#einrichtung-einer-einzelnen-docker-testmaschine>`_
+   `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Installation#einrichtung-einer-einzelnen-docker-testmaschine>`_
 
-- `OpenSubmit Demo <https://github.com/mGrapf/opensubmit/wiki/Installation#start-einer-opensubmit-demo>`_
+   `OpenSubmit Demo <https://github.com/mGrapf/opensubmit/wiki/Installation#start-einer-opensubmit-demo>`_
 
-`C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/C---Vergleichstest>`_
+- `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/C---Vergleichstest>`_
 
-- Konzept
+   Konzept
 
-- Konfiguration
+   Konfiguration
 
-`Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Lokales-Testen>`_
+- `Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Lokales-Testen>`_
 
-Development
+- Development
