@@ -7,7 +7,7 @@
 
 `Konzept <https://github.com/mGrapf/opensubmit/wiki>`_
 
-`Installation <https://github.com/mGrapf/opensubmit/wiki/Installation.rest>`_
+`Installation <https://github.com/mGrapf/opensubmit/wiki/Installation>`_
 
 `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/C---Vergleichstest>`_
 
