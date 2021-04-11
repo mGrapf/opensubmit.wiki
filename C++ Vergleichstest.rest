@@ -1,0 +1,3 @@
+Der C++ Vergleichstest führt im Grunde nacheinander eine Musterlösung und eine Studentenabgabe aus und vergleicht deren Ausgabe.
+Neben der Musterlösung kann auch eine weitere Rahmendatei existieren. Diese muss die Musterlösung mit einem *#include* direkt einbinden. Dadurch ist es möglich einzelne Funktionen und Objekte zu testen. Während des Tests wird die include-Anweisung der Musterlösung mit der der Studierendenlösung ausgetauscht.
+

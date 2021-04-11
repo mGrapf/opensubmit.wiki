@@ -1,0 +1,22 @@
+Um schnell neue Aufgaben zu erstellen, oder viele offline gespeicherte Abgaben zu testen, bietet sich der lokale Test des Executors an.
+
+Anleitung
+---------
+
+Der lokale Test kann mit **opensubmit-exec test** gestartet werden. Als weiteren Parameter müssen dazu die notwendigen Dateien oder ein Verzeichnis, welche die Dateien beinhaltet angegeben werden.
+
+Beispiel: ``opensubmit-exec test validator.py submission.cpp``
+
+Ein lokaler Test erwartet entweder klassich einen Python-Validator und eine "submission" (also eine Studierendenabgabe), oder eine C++ Musterlösung (und optional eine Rahmendatei), welche die Funktion eines Validators übernimmt und ggf. eine C++ Datei als Studierendenabgabe, welche mit dem Muster verglichen wird. Folgende Varianten sind also möglich:
+
+* validator.py & submission.*
+* validator.zip & submission.*
+* example.cpp
+* example.cpp & submission.cpp
+* example.cpp & frame.cpp
+* example.cpp & frame.cpp & submission.cpp
+
+Bis auf "validator.py" und "validator.zip" sind die Dateinamen beliebig. Bei einem C++ Vergleichstest können außerdem beliebige weitere Dateien angegeben werden (z.B. Textdateien).
+
+Praktische Beispiele
+--------------------

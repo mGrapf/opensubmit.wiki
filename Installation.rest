@@ -1,0 +1,112 @@
+Übersicht
+---------
+
+OpenSubmit besteht aus mehreren Teilen. In diesem Projekt wurde der Executor (opensubmit-exec) und die Testmaschine (als Docker Image) modifiziert. Die Installation bezieht sich immer den Einsatz der modifizierten Testmaschine. Weitere allgemeine Informationen zu OpenSubmit finden sich in der `offiziellen Dokumentation <http://docs.open-submit.org>`_.
+
+.. image:: OpenSubmit_Aufbau.png
+    :width: 100px
+
+
+Installation von OpenSubmit
+
+* Lokale Installation
+* * `Installation des Executors`_
+* * `Bedienung des Executors`_
+* Dockerbasierte Installation
+* * `Einrichtung einer einzelnen Docker-Testmaschine`_
+* * `Start einer OpenSubmit-Demo`_
+
+
+Installation des Executors
+--------------------------------
+
+Mit einem lokal installiertem Executor ist es möglich Aufgaben auf dem eigenem Computer zu testen. Zur Installation ist Python3 und Python3-Pip erforderlich:
+
+.. code-block:: sh
+
+    # ggf. python3-pip installieren
+    sudo apt-get install python3-pip
+
+Das `opensubmit-exec Installationspacket <https://github.com/mGrapf/opensubmit/blob/master/executor/dist/opensubmit_exec-0.9.9-py3-none-any.whl>`_ herunterladen und wie folgt installieren:
+
+.. code-block:: sh
+
+    # opensubmit-exec aus einem Pip-Packet installieren
+    pip3 install *.whl
+
+Alternativ kann statt eines Installationspacketes auch direkt die aktuellste Version aus Github installiert werden:
+
+.. code-block:: sh
+
+    # opensubmit-exec aus GitHub installieren
+    pip3 install git+https://github.com/mgrapf/opensubmit#egg=opensubmit-exec\&subdirectory=executor
+
+Vor dem erstmaligen Einsatz sollte außerdem eine Konfiguration erstellt werden:
+
+.. code-block:: sh
+
+    # Konfiguration erstellen
+    opensubmit-exec configcreate http://localhost
+
+Statt localhost kann die Adresse des OpenSubmit-Web-Servers angegeben werden. Wird der Executor nur für lokale Tests eingesetzt, so ist die Adresse egal, muss aber dennoch vergeben werden. Die Konfiguration befindet sich per Default unter ``/etc/opensubmit/executor.ini``. Nachdem die Konfiguration geändert wurde, sollte diese anschließend mit ``opensubmit-exec configtest`` überprüft werden.
+Weitere Informationen können mit ``opensubmit-exec help`` angezeigt werden.
+
+
+Bedienung des Executors
+------------------------
+
+Es gibt 4 Möglichkeiten den Executor zu starten:
+
+.. code-block:: sh
+
+    opensubmit-exec run
+        # Fragt einmal am Server nach einer Aufgabe und bearbeitet diese
+
+    opensubmit-exec run_forever
+        # Frag am Server dauerhaft nach Aufgaben und bearbeitet diese
+
+    opensubmit-exec test
+		# Erwartet als Parameter die zu testenden Dateien oder ein Verzeichnis, welches diese beinhaltet.
+
+Eine praktische Beschreibung der Anwendung des lokalen Tests findet sich unter `Anwensung lokaler Test <Anwendung lokaler Test.rest>`_.
+
+
+Einrichtung einer einzelnen Docker-Testmaschine
+-----------------------------------------------
+
+Eine Anleitung zur Docker-Installation finden sie `hier <https://docs.docker.com/get-docker/>`_.
+Ein Docker-Image der Testmaschine ist im `Dockerhub <https://hub.docker.com/>`_ unter `mGrapf/opensubmit-exec <https://hub.docker.com/repository/docker/mgrapf/opensubmit-exec>`_ verfügbar.
+Dieses kann durch folgende ENV-Variablen beeinflusst werden:
+
+- **OPENSUBMIT_SERVER_URL**: Angabe des OpenSubmit-Web-Servers. Wird diese nicht angegeben, so wird stattdessen localhost genutzt.
+- **OPENSUBMIT_ID**: Der Testmaschine kann zur Identifikation am Web-Server einen ID gegeben werden. Wird diese nicht vergeben, so wird stattdessen eine zufällige UUID vergeben.
+- **OPENSUBMIT_SECRET**: Per Default ist am Server und am Executor bereits das gleiche Secret vergeben. Da dieses durch den Source-Code bekannt ist, kann hier ein individuelles Secret vergeben werden.
+- **OPENSUBMIT_UPGRADE**: Es ist möglich vor dem Start eine andere Version des Executors zu installieren. Dabei bezieht sich "OPENSUBMIT_UPGRADE" auf "Pip install --uppgrade OPENSUBMIT_UPGRADE". Es kann so z.B. direkt ein Git-Repository angegeben werden.
+
+Ein Start einer Testmaschine kann z.B. wie folgt aussehen:
+
+.. code-block:: sh
+
+    docker run -d \
+	--name opensubmit-exec \
+	--restart=unless-stopped \
+    -e OPENSUBMIT_SERVER_URL=https://www.opensubmit.de \
+    -e OPENSUBMIT_ID=1 \
+    -e OPENSUBMIT_SECRET=IchBinEinSecret \
+    -e OPENSUBMIT_UPGRADE=git+https://github.com/mGrapf/opensubmit-gi#egg=opensubmit-exec\&subdirectory=executor \
+    mgrapf/opensubmit-exec:latest
+
+
+Start einer OpenSubmit-Demo
+----------------------------
+
+Für den Schnelleinstieg wurde ein Docker-Compose-Skript erstellt, welches automatisch den offiziellen OpenSubmit-Server, eine dafür notwendige Datenbank und die C++ Testmaschine herunterläd und ausführt. Führen Sie dazu folgende Schritte aus:
+
+1. `Docker installieren <https://docs.docker.com/get-docker/>`_
+2. `Docker Compose installieren <https://docs.docker.com/compose/install/>`_
+3. Diese `docker-compose.yml <https://raw.githubusercontent.com/mgrapf/opensubmit/master/deployment/docker-compose.yml>`_ herunterladen
+4. **docker-compose-up** im Terminal ausführen.
+   Die docker-compose.yml muss sich dabei im aktuellen Verzeichnis befinden.
+   Docker Compose läd nun automatisch die benötigten Docker Images herunter (ca. 2GB) und startet diese.
+5. `http://localhost:8000/ <http://localhost:8000/>`_ aufrufen um zur OpenSubmit-Weboberfläche zu gelangen.
+

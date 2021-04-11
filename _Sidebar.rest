@@ -1,0 +1,16 @@
+.. image:: favicon-96x96.png
+   :target: Home.rest
+
+**OpenSubmit**
+
+---------------
+
+`Konzept <Home.rest>`_
+
+`Installation <Installation.rest>`_
+
+`C++ Vergleichstest <C++ Vergleichstest.rest>`_
+
+`Lokales Testen <Lokales Testen.rest>`_
+
+`Development <Development.rest>`_
