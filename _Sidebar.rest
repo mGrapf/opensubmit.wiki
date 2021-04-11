@@ -5,12 +5,22 @@
 
 ---------------
 
-`Konzept <https://github.com/mGrapf/opensubmit/wiki>`_
+`Home <https://github.com/mGrapf/opensubmit/wiki>`_
 
 `Installation <https://github.com/mGrapf/opensubmit/wiki/Installation>`_
 
+- `Executor <https://github.com/mGrapf/opensubmit/wiki/Installation#installation-des-executors>`_
+
+- `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Installation#einrichtung-einer-einzelnen-docker-testmaschine>`_
+
+- `OpenSubmit Demo <https://github.com/mGrapf/opensubmit/wiki/Installation#start-einer-opensubmit-demo>`_
+
 `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/C---Vergleichstest>`_
+
+- Konzept
+
+- Konfiguration
 
 `Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Lokales-Testen>`_
 
-`Development <Development.rest>`_
+Development
