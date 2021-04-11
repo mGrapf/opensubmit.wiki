@@ -1,16 +1,16 @@
 .. image:: favicon-96x96.png
-   :target: Home.rest
+   :target: https://github.com/mGrapf/opensubmit/wiki
 
 **OpenSubmit**
 
 ---------------
 
-`Konzept <Home.rest>`_
+`Konzept <https://github.com/mGrapf/opensubmit/wiki>`_
 
-`Installation <Installation.rest>`_
+`Installation <https://github.com/mGrapf/opensubmit/wiki/Installation.rest>`_
 
-`C++ Vergleichstest <C++ Vergleichstest.rest>`_
+`C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/C---Vergleichstest>`_
 
-`Lokales Testen <Lokales Testen.rest>`_
+`Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Lokales-Testen>`_
 
 `Development <Development.rest>`_
