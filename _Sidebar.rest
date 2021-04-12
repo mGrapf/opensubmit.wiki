@@ -11,7 +11,7 @@
 
    `Executor <https://github.com/mGrapf/opensubmit/wiki/Installation#installation-des-executors>`_
 
-   `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Installation#einrichtung-einer-einzelnen-docker-testmaschine>`_
+   `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Installation#start-einer-testmaschine>`_
 
    `OpenSubmit Demo <https://github.com/mGrapf/opensubmit/wiki/Installation#start-einer-opensubmit-demo>`_
 
