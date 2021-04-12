@@ -1,20 +1,17 @@
-Übersicht
----------
-
-OpenSubmit besteht aus mehreren Teilen. In diesem Projekt wurde der Executor (opensubmit-exec) und die Testmaschine (als Docker Image) modifiziert. Die Installation bezieht sich immer den Einsatz der modifizierten Testmaschine. Weitere allgemeine Informationen zu OpenSubmit finden sich in der `offiziellen Dokumentation <http://docs.open-submit.org>`_.
-
 .. image:: OpenSubmit_Aufbau.png
     :width: 100px
 
-
-Installation von OpenSubmit
+OpenSubmit besteht aus mehreren Teilen.
+In diesem Projekt wurde der Executor (opensubmit-exec) und die Testmaschine (Docker Image mit installiertem Executor) modifiziert.
+Diese Anleitung bezieht sich auf die Installation und den Einsatz der Testmaschine. Informationen zum OpenSubmit Web-Server finden sich in der `offiziellen Dokumentation <http://docs.open-submit.org>`_.
 
 * Lokale Installation
-* * `Installation des Executors`_
-* * `Bedienung des Executors`_
+ - `Installation des Executors`_
+ - `Bedienung des Executors`_
+
 * Dockerbasierte Installation
-* * `Einrichtung einer einzelnen Docker-Testmaschine`_
-* * `Start einer OpenSubmit-Demo`_
+ - `Einrichtung einer einzelnen Docker-Testmaschine`_
+ - `Start einer OpenSubmit-Demo`_
 
 
 Installation des Executors
