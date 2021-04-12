@@ -13,8 +13,6 @@
 
    `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Installation#start-einer-testmaschine>`_
 
-   `OpenSubmit Demo <https://github.com/mGrapf/opensubmit/wiki/Installation#start-einer-opensubmit-demo>`_
-
 
 
 - `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/C---Vergleichstest>`_
