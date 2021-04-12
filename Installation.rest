@@ -7,10 +7,9 @@ Diese Anleitung bezieht sich auf die Installation und den Einsatz der Testmaschi
 
 * Lokale Installation
  - `Installation des Executors`_
- - `Bedienung des Executors`_
 
 * Dockerbasierte Installation
- - `Einrichtung einer einzelnen Docker-Testmaschine`_
+ - `Start einer Testmaschine`_
  - `Start einer OpenSubmit-Demo`_
 
 
@@ -49,9 +48,6 @@ Statt localhost kann die Adresse des OpenSubmit-Web-Servers angegeben werden. Wi
 Weitere Informationen können mit ``opensubmit-exec help`` angezeigt werden.
 
 
-Bedienung des Executors
-------------------------
-
 Es gibt 4 Möglichkeiten den Executor zu starten:
 
 .. code-block:: sh
@@ -65,10 +61,10 @@ Es gibt 4 Möglichkeiten den Executor zu starten:
     opensubmit-exec test
 		# Erwartet als Parameter die zu testenden Dateien oder ein Verzeichnis, welches diese beinhaltet.
 
-Eine praktische Beschreibung der Anwendung des lokalen Tests findet sich unter `Anwensung lokaler Test <Anwendung lokaler Test.rest>`_.
+Eine praktische Beschreibung der Anwendung des lokalen Tests findet sich unter `Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Lokales-Testen>`_.
 
 
-Einrichtung einer einzelnen Docker-Testmaschine
+Start einer Testmaschine
 -----------------------------------------------
 
 Eine Anleitung zur Docker-Installation finden sie `hier <https://docs.docker.com/get-docker/>`_.
