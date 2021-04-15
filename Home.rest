@@ -1,7 +1,8 @@
-Hier steht ein Text
+Das Wiki befindet sich aktuell in Bearbeitung!
+===============================================
+**Updates alle 2 Tage**
 
-.. ATTENTION::
-    Das Wiki befindet sich aktuell in Bearbeitung
+
 
 
 OpenSubmit besteht aus zwei Teilen: dem Webinterface und der Testmaschine. Beide Teile können unabhängig voneinander arbeiten.
