@@ -2,7 +2,7 @@ Das Wiki befindet sich aktuell in Bearbeitung!
 ===============================================
 **Updates alle 2 Tage**
 
-
+--------------
 
 
 OpenSubmit besteht aus zwei Teilen: dem Webinterface und der Testmaschine. Beide Teile können unabhängig voneinander arbeiten.
