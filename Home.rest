@@ -1,3 +1,9 @@
+Hier steht ein Text
+
+.. ATTENTION::
+    Das Wiki befindet sich aktuell in Bearbeitung
+
+
 OpenSubmit besteht aus zwei Teilen: dem Webinterface und der Testmaschine. Beide Teile können unabhängig voneinander arbeiten.
 
 Dieser OpenSubmit-Fork behandelt ausschließlich die Testmaschine, welche für die Module "Grundlagen der Informatik I und II" der "TU Chemnitz" angepasst und erweitert wurde. Ziel war die Bedienung und Weiterentwicklung der Testmaschine zu vereinfachen. Die Unterschiede zum Hauptprojekt können wie folgt zusammengefasst werden:
