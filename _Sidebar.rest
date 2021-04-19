@@ -11,25 +11,10 @@
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
 
+  `Installation <https://github.com/mGrapf/opensubmit/wiki/Executor#installation>`_
+
+  `Lokale Nutzung <https://github.com/mGrapf/opensubmit/wiki/Executor#lokale-nutzung>`_
+
 - `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
-
-
-  
-
-- `Installation <https://github.com/mGrapf/opensubmit/wiki/Installation>`_
-
-   `Executor <https://github.com/mGrapf/opensubmit/wiki/Installation#installation-des-executors>`_
-
-   `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Installation#start-einer-testmaschine>`_
-
-
-
-- `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/C---Vergleichstest>`_
-
-   Konzept
-
-   Konfiguration
-
-- `Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Lokales-Testen>`_
 
 - `Development <https://github.com/mGrapf/opensubmit/wiki/Development>`_
