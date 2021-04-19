@@ -21,5 +21,7 @@
 
     `Installation <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#installation>`_
 
+    `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#konfiguration>`_
+
 
 - `Development <https://github.com/mGrapf/opensubmit/wiki/Development>`_
