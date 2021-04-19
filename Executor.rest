@@ -62,29 +62,29 @@ Es gibt 4 Möglichkeiten den Executor zu starten:
 
 Eine praktische Beschreibung der Anwendung des lokalen Tests findet sich unter `Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Lokales-Testen>`_.
 
+Lokales Testen
+--------------------------
 
-Start einer Testmaschine
------------------------------------------------
+Um schnell neue Aufgaben zu erstellen, oder viele offline gespeicherte Abgaben zu testen, bietet sich der lokale Test des Executors an.
 
-Eine Anleitung zur Docker-Installation finden sie `hier <https://docs.docker.com/get-docker/>`_.
-Ein Docker-Image der Testmaschine ist im `Dockerhub <https://hub.docker.com/>`_ unter `mGrapf/opensubmit-exec <https://hub.docker.com/repository/docker/mgrapf/opensubmit-exec>`_ verfügbar.
-Dieses kann durch folgende ENV-Variablen beeinflusst werden:
+Anleitung
+---------
 
-- **OPENSUBMIT_SERVER_URL**: Angabe des OpenSubmit-Web-Servers. Wird diese nicht angegeben, so wird stattdessen localhost genutzt.
-- **OPENSUBMIT_ID**: Der Testmaschine kann zur Identifikation am Web-Server einen ID gegeben werden. Wird diese nicht vergeben, so wird stattdessen eine zufällige UUID vergeben.
-- **OPENSUBMIT_SECRET**: Per Default ist am Server und am Executor bereits das gleiche Secret vergeben. Da dieses durch den Source-Code bekannt ist, kann hier ein individuelles Secret vergeben werden.
-- **OPENSUBMIT_UPGRADE**: Es ist möglich vor dem Start eine andere Version des Executors zu installieren. Dabei bezieht sich "OPENSUBMIT_UPGRADE" auf "Pip install --uppgrade OPENSUBMIT_UPGRADE". Es kann so z.B. direkt ein Git-Repository angegeben werden.
+Der lokale Test kann mit **opensubmit-exec test** gestartet werden. Als weiteren Parameter müssen dazu die notwendigen Dateien oder ein Verzeichnis, welche die Dateien beinhaltet angegeben werden.
 
-Ein Start einer Testmaschine kann z.B. wie folgt aussehen:
+Beispiel: ``opensubmit-exec test validator.py submission.cpp``
 
-.. code-block:: sh
+Ein lokaler Test erwartet entweder klassich einen Python-Validator und eine "submission" (also eine Studierendenabgabe), oder eine C++ Musterlösung (und optional eine Rahmendatei), welche die Funktion eines Validators übernimmt und ggf. eine C++ Datei als Studierendenabgabe, welche mit dem Muster verglichen wird. Folgende Varianten sind also möglich:
 
-    docker run -d \
-	--name opensubmit-exec \
-	--restart=unless-stopped \
-    -e OPENSUBMIT_SERVER_URL=https://www.opensubmit.de \
-    -e OPENSUBMIT_ID=1 \
-    -e OPENSUBMIT_SECRET=IchBinEinSecret \
-    -e OPENSUBMIT_UPGRADE=git+https://github.com/mGrapf/opensubmit-gi#egg=opensubmit-exec\&subdirectory=executor \
-    mgrapf/opensubmit-exec:latest
+* validator.py & submission.*
+* validator.zip & submission.*
+* example.cpp
+* example.cpp & submission.cpp
+* example.cpp & frame.cpp
+* example.cpp & frame.cpp & submission.cpp
+
+Bis auf "validator.py" und "validator.zip" sind die Dateinamen beliebig. Bei einem C++ Vergleichstest können außerdem beliebige weitere Dateien angegeben werden (z.B. Textdateien).
+
+Praktische Beispiele
+--------------------
 
