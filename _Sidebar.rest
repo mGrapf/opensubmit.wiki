@@ -5,9 +5,11 @@
 
 ---------------
 
-- `Test-Skripte <https://github.com/mGrapf/opensubmit/wiki/test-skripte>`_
+- `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
 
-    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
+    `Installation <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#installation>`_
+
+    `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#konfiguration>`_
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
 
@@ -17,11 +19,9 @@
 
     `Lokale Nutzung <https://github.com/mGrapf/opensubmit/wiki/Executor#lokale-nutzung>`_
 
-- `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
 
-    `Installation <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#installation>`_
+- `Test-Skripte <https://github.com/mGrapf/opensubmit/wiki/test-skripte>`_
 
-    `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#konfiguration>`_
-
+    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
 
 - `Development <https://github.com/mGrapf/opensubmit/wiki/Development>`_
