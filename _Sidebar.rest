@@ -24,4 +24,6 @@
 
     `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
 
+    `Python-Skript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#python-skript>`_
+
 - `Development <https://github.com/mGrapf/opensubmit/wiki/Development>`_
