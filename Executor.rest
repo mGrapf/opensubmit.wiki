@@ -12,8 +12,8 @@ Diese Anleitung bezieht sich auf die Installation und den Einsatz der Testmaschi
  - `Start einer Testmaschine`_
 
 
-Installation des Executors
---------------------------------
+Installation
+----------------
 
 Mit einem lokal installiertem Executor ist es möglich Aufgaben auf dem eigenem Computer zu testen. Zur Installation ist Python3 und Python3-Pip erforderlich:
 
@@ -35,6 +35,10 @@ Alternativ kann statt eines Installationspacketes auch direkt die aktuellste Ver
 
     # opensubmit-exec aus GitHub installieren
     pip3 install git+https://github.com/mgrapf/opensubmit#egg=opensubmit-exec\&subdirectory=executor
+
+Konfiguration
+--------------
+
 
 Vor dem erstmaligen Einsatz sollte außerdem eine Konfiguration erstellt werden:
 
@@ -60,15 +64,10 @@ Es gibt 4 Möglichkeiten den Executor zu starten:
     opensubmit-exec test
 		# Erwartet als Parameter die zu testenden Dateien oder ein Verzeichnis, welches diese beinhaltet.
 
-Eine praktische Beschreibung der Anwendung des lokalen Tests findet sich unter `Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Lokales-Testen>`_.
-
 Lokales Testen
 --------------------------
 
 Um schnell neue Aufgaben zu erstellen, oder viele offline gespeicherte Abgaben zu testen, bietet sich der lokale Test des Executors an.
-
-Anleitung
----------
 
 Der lokale Test kann mit **opensubmit-exec test** gestartet werden. Als weiteren Parameter müssen dazu die notwendigen Dateien oder ein Verzeichnis, welche die Dateien beinhaltet angegeben werden.
 
@@ -84,7 +83,4 @@ Ein lokaler Test erwartet entweder klassich einen Python-Validator und eine "sub
 * example.cpp & frame.cpp & submission.cpp
 
 Bis auf "validator.py" und "validator.zip" sind die Dateinamen beliebig. Bei einem C++ Vergleichstest können außerdem beliebige weitere Dateien angegeben werden (z.B. Textdateien).
-
-Praktische Beispiele
---------------------
 
