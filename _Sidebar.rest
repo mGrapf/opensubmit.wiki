@@ -16,7 +16,7 @@
 
     `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/Executor#konfiguration>`_
 
-    `Lokale Nutzung <https://github.com/mGrapf/opensubmit/wiki/Executor#lokale-nutzung>`_
+    `Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Executor#lokales-testen>`_
 
 
 - `Test-Skripte <https://github.com/mGrapf/opensubmit/wiki/test-skripte>`_
