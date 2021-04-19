@@ -3,6 +3,10 @@ Eine Anleitung zur Docker-Installation finden sie `hier <https://docs.docker.com
 Ein Docker-Image der Testmaschine ist im `Dockerhub <https://hub.docker.com/>`_ unter `mGrapf/opensubmit-exec <https://hub.docker.com/repository/docker/mgrapf/opensubmit-exec>`_ verfügbar.
 Dieses kann durch folgende ENV-Variablen beeinflusst werden:
 
+
+Konfiguration
+-------------
+
 - **OPENSUBMIT_SERVER_URL**: Angabe des OpenSubmit-Web-Servers. Wird diese nicht angegeben, so wird stattdessen localhost genutzt.
 - **OPENSUBMIT_ID**: Der Testmaschine kann zur Identifikation am Web-Server einen ID gegeben werden. Wird diese nicht vergeben, so wird stattdessen eine zufällige UUID vergeben.
 - **OPENSUBMIT_SECRET**: Per Default ist am Server und am Executor bereits das gleiche Secret vergeben. Da dieses durch den Source-Code bekannt ist, kann hier ein individuelles Secret vergeben werden.
