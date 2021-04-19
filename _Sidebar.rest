@@ -7,6 +7,12 @@
 
 - `Home <https://github.com/mGrapf/opensubmit/wiki>`_
 
+- 1. Testmaschine
+
+- 2. Executor
+
+- 3. Vergleichstest
+
 - `Installation <https://github.com/mGrapf/opensubmit/wiki/Installation>`_
 
    `Executor <https://github.com/mGrapf/opensubmit/wiki/Installation#installation-des-executors>`_
