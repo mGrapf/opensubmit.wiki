@@ -1,7 +1,8 @@
 .. image:: favicon-96x96.png
    :target: https://github.com/mGrapf/opensubmit/wiki
 
-**OpenSubmit**
+
+`OpenSubmit <https://github.com/mGrapf/opensubmit/wiki>`_
 
 ---------------
 
