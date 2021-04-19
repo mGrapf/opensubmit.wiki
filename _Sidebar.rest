@@ -8,8 +8,6 @@
 
 - `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
 
-    `Installation <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#installation>`_
-
     `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#konfiguration>`_
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
