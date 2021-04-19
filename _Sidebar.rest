@@ -7,14 +7,21 @@
 
 - `Home <https://github.com/mGrapf/opensubmit/wiki>`_
 
-- `Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/Vergleichstest>`_
+- Validator <https://github.com/mGrapf/opensubmit/wiki/Validator>`_
+
+    `Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/Validator#vergleichstest>`_
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
 
     `Installation <https://github.com/mGrapf/opensubmit/wiki/Executor#installation>`_
 
+    `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/Executor#konfiguration>`_
+
     `Lokale Nutzung <https://github.com/mGrapf/opensubmit/wiki/Executor#lokale-nutzung>`_
 
 - `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
+
+    `Installation <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#installation>`_
+
 
 - `Development <https://github.com/mGrapf/opensubmit/wiki/Development>`_
