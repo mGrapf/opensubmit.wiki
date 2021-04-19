@@ -7,7 +7,7 @@
 
 - `Home <https://github.com/mGrapf/opensubmit/wiki>`_
 
-- Validator <https://github.com/mGrapf/opensubmit/wiki/Validator>`_
+- `Validator <https://github.com/mGrapf/opensubmit/wiki/Validator>`_
 
     `Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/Validator#vergleichstest>`_
 
