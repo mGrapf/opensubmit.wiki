@@ -11,9 +11,9 @@
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
 
-  `Installation <https://github.com/mGrapf/opensubmit/wiki/Executor#installation>`_
+    `Installation <https://github.com/mGrapf/opensubmit/wiki/Executor#installation>`_
 
-  `Lokale Nutzung <https://github.com/mGrapf/opensubmit/wiki/Executor#lokale-nutzung>`_
+    `Lokale Nutzung <https://github.com/mGrapf/opensubmit/wiki/Executor#lokale-nutzung>`_
 
 - `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
 
