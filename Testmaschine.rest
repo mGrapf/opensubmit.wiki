@@ -1,0 +1,27 @@
+
+
+Start einer Testmaschine
+-----------------------------------------------
+
+Eine Anleitung zur Docker-Installation finden sie `hier <https://docs.docker.com/get-docker/>`_.
+Ein Docker-Image der Testmaschine ist im `Dockerhub <https://hub.docker.com/>`_ unter `mGrapf/opensubmit-exec <https://hub.docker.com/repository/docker/mgrapf/opensubmit-exec>`_ verfügbar.
+Dieses kann durch folgende ENV-Variablen beeinflusst werden:
+
+- **OPENSUBMIT_SERVER_URL**: Angabe des OpenSubmit-Web-Servers. Wird diese nicht angegeben, so wird stattdessen localhost genutzt.
+- **OPENSUBMIT_ID**: Der Testmaschine kann zur Identifikation am Web-Server einen ID gegeben werden. Wird diese nicht vergeben, so wird stattdessen eine zufällige UUID vergeben.
+- **OPENSUBMIT_SECRET**: Per Default ist am Server und am Executor bereits das gleiche Secret vergeben. Da dieses durch den Source-Code bekannt ist, kann hier ein individuelles Secret vergeben werden.
+- **OPENSUBMIT_UPGRADE**: Es ist möglich vor dem Start eine andere Version des Executors zu installieren. Dabei bezieht sich "OPENSUBMIT_UPGRADE" auf "Pip install --uppgrade OPENSUBMIT_UPGRADE". Es kann so z.B. direkt ein Git-Repository angegeben werden.
+
+Ein Start einer Testmaschine kann z.B. wie folgt aussehen:
+
+.. code-block:: sh
+
+    docker run -d \
+	--name opensubmit-exec \
+	--restart=unless-stopped \
+    -e OPENSUBMIT_SERVER_URL=https://www.opensubmit.de \
+    -e OPENSUBMIT_ID=1 \
+    -e OPENSUBMIT_SECRET=IchBinEinSecret \
+    -e OPENSUBMIT_UPGRADE=git+https://github.com/mGrapf/opensubmit-gi#egg=opensubmit-exec\&subdirectory=executor \
+    mgrapf/opensubmit-exec:latest
+
