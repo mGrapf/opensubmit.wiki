@@ -4,6 +4,9 @@
 
 --------------
 
+.. image:: OpenSubmit_Aufbau.png
+
+
 OpenSubmit besteht aus folgenden Bestandteilen:
 
 - **Webserver**
