@@ -8,19 +8,10 @@
 
 Ein OpenSubmit-System besteht aus folgenden Bestandteilen:
 
-- **Webserver:** Der Webserver dient als Kommunikationsschnittstelle, über dem Dozenten und Studierende ihre Aufgaben einreichen können. Technisch besteht dieser aus dem Python-Programm *opensubmit-web* und einer Datenbank.
+- **Webserver:** Der Webserver dient als Kommunikationsschnittstelle. In diesem können Kurse mit Aufgaben verwaltet und Lösungen eingereicht werden. Technisch besteht er aus dem Python-Programm *opensubmit-web* und einer Datenbank.
 
-- **Testmaschine:** Um die eingereichten Aufgaben testen zu können, können beliebig viele Testmaschienen eingesetzt werden. Diese fragen am Webserver nach neuen Abgaben, testen diese und teilen anschließend das Testergebnis wieder dem Server mit. Als Testmaschine wird ein System verstanden, auf welchem der sogenannte *Executor*, also das Python-Programm *opensubmit-exec*, ausgeführt wird. Für den praktischen Betrieb ist dazu ein Docker-Container vorgesehen. Zu Aufgabenerstellung kann der Executor außerdem auch direkt auf dem eigenen Computer installiert werden, um einen Testlauf direkt starten zu können.
+- **Testmaschine:** Um die eingereichten Aufgaben testen zu können, können beliebig viele Testmaschienen eingesetzt werden. Dabei kann jede Testmaschine technisch auf das eigene Anwendungsgebiet angepasst werden. Diese fragen am Webserver nach neuen Abgaben, testen diese und teilen anschließend das Testergebnis wieder dem Server mit. Als Testmaschine wird ein System verstanden, auf welchem der sogenannte *Executor*, also das Python-Programm *opensubmit-exec*, ausgeführt wird. Für den praktischen Betrieb ist dazu ein Docker Container vorgesehen. Zu Aufgabenerstellung kann der Executor außerdem auch direkt auf dem eigenen Computer installiert werden, um einen Testlauf direkt starten zu können.
 
 Beide Teile können unabhängig voneinander arbeiten.
-Dieser OpenSubmit-Fork behandelt ausschließlich die Testmaschine, welche für die Module "Grundlagen der Informatik I und II" der "TU Chemnitz" angepasst und erweitert wurde. Ziel war die Bedienung und Weiterentwicklung der Testmaschine zu vereinfachen. Die Unterschiede zum Hauptprojekt können wie folgt zusammengefasst werden:
-
-* Die Dokumentation wurde in deutscher Sprache verfasst.
-* Projektdateien, welche nicht die Testmaschine betreffen, wurden entfernt.
-* Die Testmaschine wurde u.a. um folgende Funktionen erweitert:
-
-    * Automatischer Vergleich von C++ Programmen mit einer Mustervorlage
-    * Erleichterte Bedienung des lokalen Tests
-    * Sicherheitsfeatures: u.a. die Möglichkeit der Programmausführung mit einem eingeschränktem Nutzerprofil
-
-
+Dieser OpenSubmit-Fork behandelt ausschließlich die Testmaschine, welche für die Module "Grundlagen der Informatik I und II" der "TU Chemnitz" angepasst und erweitert wurde. Ziel war die Bedienung und Weiterentwicklung der Testmaschine zu vereinfachen.
+Informationen zum OpenSubmit-Server, bzw. allgemein zu OpenSubmit finden sich in der `offiziellen Dokumentation <http://docs.open-submit.org/en/latest/>`_
