@@ -6,7 +6,7 @@
 
 ---------------
 
-- `Docker-Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
+- `Testmaschine (Docker) <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
 
     `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#konfiguration>`_
 
