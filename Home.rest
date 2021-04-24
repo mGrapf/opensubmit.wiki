@@ -6,6 +6,8 @@
 
 .. image:: OpenSubmit_Aufbau.png
 
+-------------------------
+
 Ein OpenSubmit-System besteht aus folgenden Bestandteilen:
 
 - **Webserver:** Der Webserver dient als Kommunikationsschnittstelle. In diesem können Kurse mit Aufgaben verwaltet und Lösungen eingereicht werden. Technisch besteht er aus dem Python-Programm *opensubmit-web* und einer Datenbank.
@@ -13,5 +15,5 @@ Ein OpenSubmit-System besteht aus folgenden Bestandteilen:
 - **Testmaschine:** Um die eingereichten Aufgaben testen zu können, können beliebig viele Testmaschienen eingesetzt werden. Dabei kann jede Testmaschine technisch auf das eigene Anwendungsgebiet angepasst werden. Diese fragen am Webserver nach neuen Abgaben, testen diese und teilen anschließend das Testergebnis wieder dem Server mit. Als Testmaschine wird ein System verstanden, auf welchem der sogenannte *Executor*, also das Python-Programm *opensubmit-exec*, ausgeführt wird. Für den praktischen Betrieb ist dazu ein Docker Container vorgesehen. Zu Aufgabenerstellung kann der Executor außerdem auch direkt auf dem eigenen Computer installiert werden, um einen Testlauf direkt starten zu können.
 
 Beide Teile können unabhängig voneinander arbeiten.
-Dieser OpenSubmit-Fork behandelt ausschließlich die Testmaschine, welche für die Module "Grundlagen der Informatik I und II" der "TU Chemnitz" angepasst und erweitert wurde. Ziel war die Bedienung und Weiterentwicklung der Testmaschine zu vereinfachen.
+Dieser OpenSubmit-Fork behandelt ausschließlich die Testmaschine, welche für die Module "Grundlagen der Informatik I und II" der "TU Chemnitz" angepasst und erweitert wurde. Ziel war die Bedienung und Weiterentwicklung zu vereinfachen, sowie die Sicherheit des Systems zu erhöhen.
 Informationen zum OpenSubmit-Server, bzw. allgemein zu OpenSubmit finden sich in der `offiziellen Dokumentation <http://docs.open-submit.org/en/latest/>`_
