@@ -192,10 +192,12 @@ Es können beliebige viele Testfälle, durch **TEST_CASE_** und weiteren, unters
 INPUT_DELAY
 ------------------------
 
-Alle Eingaben erfolgen sowohl als Parameter, als auch im Terminal. 
+Alle Eingaben erfolgen sowohl als Parameter, als auch im Terminal. Da der zeitliche Ablauf eines Programmes allerdings vom Betriebssystem beeinflusst wird, kann der Zeitpunkt einer Eingabe nicht vorhergesagt werden. Um dies zu kompensieren, kann ein Delay vorgegeben werden.
 
 HIDE_INPUT
 ------------------------
+
+Die Eingabe kann auch ganz verborgen werden.
 
 REPLACE
 ------------------------
