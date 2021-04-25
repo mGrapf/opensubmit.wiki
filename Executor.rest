@@ -1,21 +1,10 @@
-.. image:: OpenSubmit_Aufbau.png
-    :width: 100px
-
-OpenSubmit besteht aus mehreren Teilen.
-In diesem Projekt wurde der Executor (opensubmit-exec) und die Testmaschine (Docker Image mit installiertem Executor) modifiziert.
-Diese Anleitung bezieht sich auf die Installation und den Einsatz der Testmaschine. Informationen zum OpenSubmit Web-Server finden sich in der `offiziellen Dokumentation <http://docs.open-submit.org>`_.
-
-* Lokale Installation
- - `Installation des Executors`_
-
-* Dockerbasierte Installation
- - `Start einer Testmaschine`_
-
+Der Executor ist das ausführende Programm, welches die abgegebene Aufgabe, sowie das Testskript (bzw. das Programmmuster) vom Server abruft und testet.
+Wenn der Executor auf dem eigenen Computer installiert wird, kann mit diesem zusätzlich auch lokal ein Testlauf gestartet werden. Dies erleichtert die Testentwicklung neuer Aufgaben erheblich.
 
 Installation
 ----------------
 
-Mit einem lokal installiertem Executor ist es möglich Aufgaben auf dem eigenem Computer zu testen. Zur Installation ist Python3 und Python3-Pip erforderlich:
+Zur Installation ist Python3 und Python3-Pip erforderlich:
 
 .. code-block:: sh
 
