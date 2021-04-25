@@ -3,7 +3,10 @@ Python-Skript
 
     „Das automatisierte Testen wird in OpenSubmit von einem Python 3-Skript durchgeführt, welches für jede Aufgabe neu erstellt werden muss. Was dieses Skript tut, ist Ihnen überlassen - am Ende benötigt OpenSubmit nur einen Hinweis auf das Ergebnis. Allgemeine Aufgaben wie das Kompilieren und Ausführen von Code werden von Hilfsfunktionen unterstützt, die Sie in diesem Skript verwenden können.“ [#FN1]_
 
+
 Ein Python-Skript einer Aufgabe, in der eine Dezimalzahl in eine Binärzahl umzuwandeln ist, könnte wie folgt aussehen:
+
+
 
 .. code-block:: python
 
@@ -15,6 +18,7 @@ Ein Python-Skript einer Aufgabe, in der eine Dezimalzahl in eine Binärzahl umzu
      ['9', '1001'],
      ['15', '1111']
  ]
+
  
  def validate(job):
      ob.run_compiler(compiler=GPP, inputs=['dec_to_bin.cpp'], output='dec_to_bin')
@@ -39,10 +43,8 @@ Auf eine Konkrete Anleitung der Verwendung des Python-Skripts wird hier verzicht
 * Zufällige Programmeingaben sind quasi nicht möglich.
 
 
-.. _cpp vergleichstest
-
-C++ Vergleichstest
-====================
+Vergleichstest
+==================
 
 Gerade für den Einstieg in OpenSubmit und den Aufbau erster Aufgaben kann die Komplexität der Python-Aufgabenerstellung eine große Hürde darstellen. Deshalb wurde, um das Erstellen von C++ Aufgaben zu vereinfachen und zu beschleunigen, ein einzelnes und universell einsetzbares Validierungs-Skript geschrieben und im Executor integriert. Dieses kann den von Studierenden abgegebenen C++ Code mit einer Vorlage vergleichen.
 
