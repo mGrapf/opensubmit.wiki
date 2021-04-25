@@ -12,6 +12,10 @@
     
     `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
 
+        `Deteillierte Beschreibung der Konfigurationenen`_
+
+        `Testen von Funktionen und Klassen`_
+
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
 
