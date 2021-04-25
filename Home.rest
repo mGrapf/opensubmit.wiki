@@ -12,9 +12,29 @@ Ein OpenSubmit-System besteht aus folgenden Bestandteilen:
 
 - **Webserver:** Der Webserver dient als Kommunikationsschnittstelle. In diesem können Kurse mit Aufgaben verwaltet und Lösungen eingereicht werden. Technisch besteht er aus dem Python-Programm *opensubmit-web* und einer Datenbank.
 
-- **Testmaschine:** Um die eingereichten Aufgaben testen zu können, können beliebig viele Testmaschienen eingesetzt werden. Dabei kann jede Testmaschine technisch auf das eigene Anwendungsgebiet angepasst werden. Diese fragen am Webserver nach neuen Abgaben, testen diese und teilen anschließend das Testergebnis wieder dem Server mit. Als Testmaschine wird ein System verstanden, auf welchem der sogenannte *Executor*, also das Python-Programm *opensubmit-exec*, ausgeführt wird. Für den praktischen Betrieb ist dazu ein Docker Container vorgesehen. Zu Aufgabenerstellung kann der Executor außerdem auch direkt auf dem eigenen Computer installiert werden, um einen Testlauf direkt starten zu können.
+- **Testmaschine:** Um die eingereichten Aufgaben testen zu können, können beliebig viele Testmaschienen eingesetzt werden. Dabei kann jede Testmaschine technisch auf das eigene Anwendungsgebiet angepasst werden. Diese fragen am Webserver nach neuen Abgaben, testen diese und teilen anschließend das Testergebnis wieder dem Server mit. Als Testmaschine wird ein System verstanden, auf welchem der sogenannte *Executor*, also das Python-Programm *opensubmit-exec*, ausgeführt wird. Für den praktischen Betrieb ist dazu ein Docker Container vorgesehen. Für jede Aufgabe benötigt der Executor ein Test-Skript, welches die individuellen Testanweisungen enthält. Zur Aufgabenerstellung kann der Executor außerdem auch direkt auf dem eigenen Computer installiert werden, um einen Testlauf direkt starten zu können.
 
 Beide Teile können unabhängig voneinander arbeiten.
 Dieser OpenSubmit-Fork behandelt ausschließlich die Testmaschine, welche für die Module "Grundlagen der Informatik I und II" der "TU Chemnitz" angepasst und erweitert wurde. Ziel war die Bedienung und Weiterentwicklung zu vereinfachen, sowie die Sicherheit des Systems zu erhöhen.
 Informationen zum OpenSubmit-Server, bzw. allgemein zu OpenSubmit finden sich in der `offiziellen Dokumentation <http://docs.open-submit.org/en/latest/>`_.
 
+-------
+
+Folgende Punkte wurden im Vergleich zum Hauptprojekt verändert und werden im Wiki beschrieben:
+
+1. `Test-Skripte <https://github.com/mGrapf/opensubmit/wiki/test-skripte>`_
+  * Universes `C++ Vergleichsskript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
+
+2. 'Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
+  * Der C++ Vergleichstest wurde integriert
+  * Vereinfachen der lokalen Tests
+  * Testausführung als anderer Nutzer (mit eingeschränkten Berechtigungen)
+  * Dauerausführung für den Livebetrieb
+  * Optionen in der Erstellung der Konfiguration erweitert
+
+3. `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>_: 
+  * Neuer Executor integriert
+  * Mehr Konfigurationsmöglichkeiten:
+    * Update des Executors
+    * Vergabe von ID und Secret
+  * ARM-Variante
