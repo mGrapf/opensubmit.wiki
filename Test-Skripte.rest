@@ -39,7 +39,7 @@ Auf eine Konkrete Anleitung der Verwendung des Python-Skripts wird hier verzicht
 * Zufällige Programmeingaben sind quasi nicht möglich.
 
 
-.. cpp vergleichstest:
+.. cpp vergleichstest
 
 C++ Vergleichstest
 ====================
