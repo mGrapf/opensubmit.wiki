@@ -10,11 +10,11 @@
 
     `Python-Skript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#python-skript>`_
     
-    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
+    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp-vergleichstest>`_
 
         `Konzept <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Konzept>`_
 
-        `Funktionen und Klassen <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Funktionen_und_Klassen>`_
+        `Funktionen und Klassen <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Funktionen-und-Klassen>`_
 
         `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Testkonfiguration>`_
 
