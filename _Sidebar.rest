@@ -12,9 +12,11 @@
     
     `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
 
-        `Testkonfigurationen <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Testkonfigurationen>`_
+        `Konzept <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Konzept>`_
 
-        `C++ Rahmendatei<https://github.com/mGrapf/opensubmit/wiki/test-skripte#C++Rahmendatei>`_
+        `Funktionen und Klassen <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Funktionen_und_Klassen>`_
+
+        `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Konfiguration >`_
 
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
