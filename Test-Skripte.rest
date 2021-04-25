@@ -3,8 +3,12 @@ Python-Skript
 
     „Das automatisierte Testen wird in OpenSubmit von einem Python 3-Skript durchgeführt, welches für jede Aufgabe neu erstellt werden muss. Was dieses Skript tut, ist Ihnen überlassen - am Ende benötigt OpenSubmit nur einen Hinweis auf das Ergebnis. Allgemeine Aufgaben wie das Kompilieren und Ausführen von Code werden von Hilfsfunktionen unterstützt, die Sie in diesem Skript verwenden können.“ [#FN1]_
 
+Auf eine Konkrete Anleitung der Verwendung des Python-Skripts wird hier verzichtet und stattdessen auf die `OpenSubmit Dokumentation <http://docs.open-submit.org/en/latest/teacher.html#how-to-write-a-test-script>`_ verwiesen. Neben dem Vorteil der völligen Freiheit in der Testerstellung hat die Verwendung des Python-Skripts aber auch Nachteile:
+* Python-Kenntnisse sind zwingend notwendig, auch wenn Python in der Lehre keine Verwendung findet.
+* Die Kontrolle der Programmausgabe ist besonders bei reinen "Input-Output-Aufgaben" sehr aufwendig.
+* Zufällige Programmeingaben sind quasi nicht möglich.
 
-
+Deshalb wurde für die Module "Grundlagen der Informatik I und II" ein C++ Vergleichsskript entwickelt.
 
 C++ Vergleichstest
 ---------------------------
@@ -221,5 +225,7 @@ Werden Wörter gruppiert, so werden folgende Zeichenoptionen nur den entsprechen
 
 
 Quellen
-^^^^^^^^^
+---------
+
 .. [#FN1] http://docs.open-submit.org/en/latest/teacher.html#automated-testing-of-submissions
+
