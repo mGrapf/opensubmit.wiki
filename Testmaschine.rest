@@ -1,3 +1,5 @@
+Jeder System, welches das Programm *opensubmit-exec* ausführt und sich beim Webserver anmeldet, wird als Testmaschine bezeichnet. Für den Live-Einsatz wurde dazu ein Docker Image erstellt. Dies ermöglicht einen universellen Einsatz und durch die Virtualisierung einen erhöhten Schutz.
+
 Eine Testmaschine kann virtuell als Docker Container gestartet werden.
 Eine Anleitung zur Docker-Installation finden sie `hier <https://docs.docker.com/get-docker/>`_.
 Ein Docker-Image der Testmaschine ist im `Dockerhub <https://hub.docker.com/>`_ unter `mGrapf/opensubmit-exec <https://hub.docker.com/repository/docker/mgrapf/opensubmit-exec>`_ verfügbar.
