@@ -10,7 +10,7 @@
 
     `Python-Skript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#python-skript>`_
     
-    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp-vergleichstest>`_
+    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#vergleichstest>`_
 
         `Konzept <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Konzept>`_
 
