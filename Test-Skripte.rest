@@ -46,10 +46,10 @@ C++ Vergleichstest
 
 Gerade für den Einstieg in OpenSubmit und den Aufbau erster Aufgaben kann die Komplexität der Python-Aufgabenerstellung eine große Hürde darstellen. Deshalb wurde, um das Erstellen von C++ Aufgaben zu vereinfachen und zu beschleunigen, ein einzelnes und universell einsetzbares Validierungs-Skript geschrieben und im Executor integriert. Dieses kann den von Studierenden abgegebenen C++ Code mit einer Vorlage vergleichen.
 
-Diese Anleitung behandelt zunächst das `Konzept`_ und anschließend die `Testkonfiguration`_.
+Diese Anleitung behandelt zunächst das `Konzept`_ und anschließend die `Testkonfiguration`_ .
 
 Konzept
--------
+========
 
 Statt einer Datei "validator.py" kann nun für jede Aufgabe eine beliebige *.cpp-Datei als Muster definiert werden. Ein Beispiel einer Vorlage könnte bei einer Aufgabe „dec_to_bin“ in C++ wie folgt aussehen:
 
@@ -79,7 +79,47 @@ Der C++ Vergleichstest führt im Grunde nacheinander eine Musterlösung und eine
 
 Eine Testkonfiguration definiert weitere Einstellungen, wie die Testeingaben und wird direkt in der C++ Datei als Kommentar geschrieben. So wird das Anlegen unnötig vieler Dateien verhindert und die Musterlösung kann weiterhin auch eigenständig kompiliert und ausgeführt werden. Sie wird mit ``[CONFIG]`` eingeleitet und mit ``;EOF`` beendet.
 
-Folgend werden alle Konfigurationsmöglichkeiten aufgeführt. Mit einem kleinen x werden beliebige Werte beschrieben. Die Angaben nach dem = geben die Default-Werte an. Alle binären Einstellungen können also mit einem *True* aktiviert werden können.
+Test von Funktionen und Klassen
+================================
+
+Um Funktionen und Klassen etc. zu testen, kann neben der Musterlösung auch eine weitere C++ Rahmendatei existieren. Diese muss die Musterlösung mit einem *#include* direkt einbinden. Zunächst ein Beispiel einer einer Aufgabe, in der ausschließlich eine Funktion geschrieben werden soll, die eine übergebene Zahl verdoppelt zurück gibt. Eigene Programmausgaben sollen nicht getätigt werden.
+
+Beispiel der Musterlösung "example.cpp":
+
+.. code-block:: c++
+
+    int double(int a){
+        return a*a;
+    }
+
+Beispiel der Rahmendatei "main.cpp":
+
+.. code-block:: c++
+
+    // [CONFIG]
+    // TEST_CASE_1 = $RANDOM(0,1024)
+    // ;EOF
+    #include <iostream>
+    #include "example.cpp"
+    int double(int);
+
+    int main(){
+        int d; std::cin >> d;
+        std::cout << double(d);
+        return 0;
+    }
+
+Während des Tests wird die include-Anweisung der Musterlösung mit der der Studierendenlösung ausgetauscht. Der Executor kompiliert zunächst die Rahmendatei mit eingebundener Musterlösung und anschließend die Rahmendatei mit eingebundener Studentenabgabe. Da die Studentenabgabe nicht über eine Headerdatei eingebunden wird, kann so der gesamte Code überprüft werden. Der Executor führt vor dem Kompilieren außerdem folgende Schritte durch:
+
+* Wenn die Rahmendatei eine main-Funktion enthält, wird eine ggf. doppelt vorhandene main-Funktion aus dem Muster und aus der Studentenabgabe entfernt.
+
+* Enthält die Studentenabgabe eine include-Anweisung, welche sich nicht im Muster befindet, bricht der Test als fehlgeschlagen mit einem entsprechenden Hinweis ab. Dies soll verhindern, dass der Student weitere fremde Bibliotheken zur Aufgabenlösung einbindet oder gar der Testmaschine Schaden zufügt. Wenn der Student Bibliotheken verwenden darf, müssen diese auch in der Musterdatei eingebunden werden.
+
+
+Testkonfiguration
+=============================================
+
+Alle weiteren Einstellungen für den Test einer Aufgabe werden als Kommentar in der Konfiguration definiert. Folgend werden zunächst alle Konfigurationsmöglichkeiten aufgeführt und anschließend erklärt. Mit einem kleinen x werden beliebige Werte beschrieben. Die Angaben nach dem = geben die Default-Werte an. Alle binären Einstellungen können also mit einem *True* aktiviert werden können.
 
 * Testfälle / Eingabe:
     * `TEST_CASE_x`_ =
@@ -103,10 +143,6 @@ Folgend werden alle Konfigurationsmöglichkeiten aufgeführt. Mit einem kleinen 
     * `SUBMISSION_FILENAME`_ =
     * `ALLOW_LIBRARIES`_ =
     * `FORBID_LOOPS`_ = FALSE
-
-
-Testkonfigurationen
-=============================================
 
 
 TEST_CASE_x
@@ -152,8 +188,6 @@ Es können beliebige viele Testfälle, durch **TEST_CASE_** und weiteren, unters
 
 * Mit **$RANDOM(x,x)**, bzw. **$x*RANDOM(x,x)** können Zufallszahlszahlen erzeugt werden. Der Befehl erwartet innerhalb der Klammern einen Minimal- und einen Maximalwert der zu generierenden Zufallszahl. Neben ganzen Zahlen können auch Kommazahlen eingetragen  und generiert werden. Sollen mehrere Zufallszahlen mit gleichen Parametern generiert werden, so kann durch eine Wiederholungsangabe, direkt nach dem **$** und ein anschließedem * als Multiplikationssymbol, die Anzahl der zu generierenden Zahlen vorgegeben werden.
 * Mit **$CHOICE(x,x)** und **$x*CHOICE(x,x)** kann zufällig eine Wahl von vorgegebenen Parametern getroffen werden. Der Befehl erwartet beliebig viele, durch Komma getrennte Parameter/Strings. Anführungszeichen werden dabei ignoriert.  Sollen mehrere Strings hintereinander gewählt werden, so kann dies durch eine vorherige Anzahl definiert werden. Dies geschieht i n der Form . Die Wahl geschieht dabei "mit zurücklegen".
-
-
 
 INPUT_DELAY
 ------------------------
@@ -256,10 +290,7 @@ Per Default sind in der Abgabe nur Bibliotheken erlaubt, welche ebenfalls in der
 
 
 
-C++ Rahmendatei
-==================================
 
-Neben der Musterlösung kann auch eine weitere C++ Rahmendatei existieren. Diese muss die Musterlösung mit einem *#include* direkt einbinden. Dadurch ist es möglich einzelne Funktionen und Objekte zu testen. Während des Tests wird die include-Anweisung der Musterlösung mit der der Studierendenlösung ausgetauscht.
 
 
 Quellen
