@@ -46,6 +46,11 @@ C++ Vergleichstest
 
 Gerade für den Einstieg in OpenSubmit und den Aufbau erster Aufgaben kann die Komplexität der Python-Aufgabenerstellung eine große Hürde darstellen. Deshalb wurde, um das Erstellen von C++ Aufgaben zu vereinfachen und zu beschleunigen, ein einzelnes und universell einsetzbares Validierungs-Skript geschrieben und im Executor integriert. Dieses kann den von Studierenden abgegebenen C++ Code mit einer Vorlage vergleichen.
 
+Diese Anleitung behandelt zunächst das `Konzept`_ und anschließend die `Testkonfiguration`_.
+
+Konzept
+-------
+
 Statt einer Datei "validator.py" kann nun für jede Aufgabe eine beliebige *.cpp-Datei als Muster definiert werden. Ein Beispiel einer Vorlage könnte bei einer Aufgabe „dec_to_bin“ in C++ wie folgt aussehen:
 
 .. code-block:: c++
