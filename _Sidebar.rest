@@ -16,7 +16,7 @@
 
         `Funktionen und Klassen <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Funktionen_und_Klassen>`_
 
-        `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Konfiguration >`_
+        `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Testkonfiguration>`_
 
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
