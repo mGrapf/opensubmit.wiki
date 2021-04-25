@@ -6,9 +6,12 @@
 
 ---------------
 
-- `Testmaschine (Docker) <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
+- `Test-Skripte <https://github.com/mGrapf/opensubmit/wiki/test-skripte>`_
 
-    `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#konfiguration>`_
+    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
+
+    `Python-Skript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#python-skript>`_
+
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
 
@@ -18,9 +21,6 @@
 
     `Lokales Testen <https://github.com/mGrapf/opensubmit/wiki/Executor#lokales-testen>`_
 
+- `Testmaschine (Docker) <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_
 
-- `Test-Skripte <https://github.com/mGrapf/opensubmit/wiki/test-skripte>`_
-
-    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
-
-    `Python-Skript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#python-skript>`_
+    `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/Testmaschine#konfiguration>`_
