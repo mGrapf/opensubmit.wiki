@@ -46,18 +46,7 @@ C++ Vergleichstest
 
 Gerade für den Einstieg in OpenSubmit und den Aufbau erster Aufgaben kann die Komplexität der Python-Aufgabenerstellung eine große Hürde darstellen. Deshalb wurde, um das Erstellen von C++ Aufgaben zu vereinfachen und zu beschleunigen, ein einzelnes und universell einsetzbares Validierungs-Skript geschrieben und im Executor integriert. Dieses kann den von Studierenden abgegebenen C++ Code mit einer Vorlage vergleichen.
 
-Statt einer Datei "validator.py" kann nun für jede Aufgabe eine beliebige *.cpp-Datei als Muster definiert werden.
-
-* Vergleich mit einer Musterdatei
-* Vergleich mit einer Muster- und einer Rahmendatei
-* Testeingaben
-* Vergleich der Ausgabe
-* Weitere Konfigurationsmöglichkeiten
-
-
-Die Testkonfiguration wird direkt im Programmcode der C++ Beispieldatei definiert. Dies erfolgt innerhalb eines zusammenhängenden Kommentars, in welchem durch die fest definierten Kommandos „[CONFIG]” und „;EOF” die gesamte Testkonfiguration geschrieben wird. So wird das Anlegen unnötig vieler Dateien verhindert und die Musterlösung kann weiterhin auch eigenständig kompiliert und ausgeführt werden.
-
-Ein Beispiel einer Vorlage könnte bei einer Aufgabe „dec_to_bin“ in C++ wie folgt aussehen:
+Statt einer Datei "validator.py" kann nun für jede Aufgabe eine beliebige *.cpp-Datei als Muster definiert werden. Ein Beispiel einer Vorlage könnte bei einer Aufgabe „dec_to_bin“ in C++ wie folgt aussehen:
 
 .. code-block:: c++
 
@@ -81,20 +70,12 @@ Ein Beispiel einer Vorlage könnte bei einer Aufgabe „dec_to_bin“ in C++ wie
         return 0;
     }
 
-
-
-
-
-
 Der C++ Vergleichstest führt im Grunde nacheinander eine Musterlösung und eine Studentenabgabe aus und vergleicht deren Ausgabe.
-Neben der Musterlösung kann auch eine weitere Rahmendatei existieren. Diese muss die Musterlösung mit einem *#include* direkt einbinden. Dadurch ist es möglich einzelne Funktionen und Objekte zu testen. Während des Tests wird die include-Anweisung der Musterlösung mit der der Studierendenlösung ausgetauscht.
 
-Die C++ Konfugration kann direkt in einer C++ Datei als kommentar geschrieben werden. Dies erspart eine aufwendige Erstellung zusätzlicher Dateien. Die Test-Konfiguration wird mit **[CONFIG]** eingeleitet und mit **;EOF** beendet. In ihr können sowohl die einzelnen Testfälle (also die Testeingabe) erstellt werden, als auch weitere Einstellungen zum Test, bzw. Vergleich der Ausgaben getätigt werden. In der folgenden Beschreibung werden mit einem kleinen x beliebige Werte beschrieben. Die Angaben nach dem = geben die Default-Werte an, wobei alle binären Einstellungen mit einem True aktiviert werden können.
+Eine Testkonfiguration definiert weitere Einstellungen, wie die Testeingaben und wird direkt in der C++ Datei als Kommentar geschrieben. So wird das Anlegen unnötig vieler Dateien verhindert und die Musterlösung kann weiterhin auch eigenständig kompiliert und ausgeführt werden. Sie wird mit ``[CONFIG]`` eingeleitet und mit ``;EOF`` beendet.
 
-* Allgemeine Einstellungen:
-    * `SUBMISSION_FILENAME`_ =
-    * `ALLOW_LIBRARIES`_ =
-    * `FORBID_LOOPS`_ = FALSE
+Folgend werden alle Konfigurationsmöglichkeiten aufgeführt. Mit einem kleinen x werden beliebige Werte beschrieben. Die Angaben nach dem = geben die Default-Werte an. Alle binären Einstellungen können also mit einem *True* aktiviert werden können.
+
 * Testfälle / Eingabe:
     * `TEST_CASE_x`_ =
     * `INPUT_DELAY`_ = 0.01
@@ -113,27 +94,14 @@ Die C++ Konfugration kann direkt in einer C++ Datei als kommentar geschrieben we
     * `RANDOM_CHAR_ORDER`_ = FALSE
     * `COMPARE_LINE_BY_LINE`_ = FALSE
     * `COMPARE_WORD_BY_WORD`_ = FALSE
+* Allgemeine Einstellungen:
+    * `SUBMISSION_FILENAME`_ =
+    * `ALLOW_LIBRARIES`_ =
+    * `FORBID_LOOPS`_ = FALSE
 
 
 Detaillierte Beschreibung der Konfigurationen
 =============================================
-
-SUBMISSION_FILENAME
-------------------------
-
-Per Default kann der Dateiname der abzugebenden Datei beliebig sein. Dies ist nur möglich, wenn genau eine Datei abgegeben wird. Sollen mehrere Dateien abgegeben werden, oder allgemein der Dateiname vorgegeben werden, kann dieser hier definiert werden. Die Angabe muss exakt der geforderten Datei, inkl. Dateiendung entsprechen.
-
-
-FORBID_LOOPS
-------------------------
-
-Sollen Aufgaben rekursiv gelöst werden, so kann mit *FORBID_LOOPS = TRUE* die Abgabe auf Schleifen durchsucht werden. Wird eine While- oder For-Schleife gefunden, wird der Test als FAIL bewertet und entsprechendes Feedback gegeben.
-
-
-ALLOW_LIBRARIES
-------------------------
-
-Per Default sind in der Abgabe nur Bibliotheken erlaubt, welche ebenfalls in der Beispielvorlage vorkommen. Dies dient zum einen der Sicherheit der Testmaschine und verhindert nicht kontrolliertbaren Code. Wird in der Abgabe eine Bibliothek gefunden, welche nicht in der Beispielvorlage vorkommt, so wird ein entsprechendes Feedback gegeben, in welchem die in der Vorlage vorkommenden Bibliotheken, als erlaubte Bibliotheken, aufgezählt werden. Optionale Bibliotheken können so bereits in der Vorlage definiert werden und werden somit ggf. im Feedback angezeigt, oder aber durch *ALLOW_LIBRARIES = x* geduldet werden. Solche Bibliotheken werden erlaubt, nicht jedoch im Feedback angezeigt. Dies ermöglicht zusätzliche, geduldete Lösungswege.
 
 
 TEST_CASE_x
@@ -262,6 +230,31 @@ COMPARE_WORD_BY_WORD
 
 Ehemals: " group_words"
 Werden Wörter gruppiert, so werden folgende Zeichenoptionen nur den entsprechenden Wörtern zugeordnet. Die Gruppierung ist, wie bei Zeilen, beim Überspringen von Wörtern, oder bei zufälliger Reihenfolge von Wörtern, automatisch aktiv.
+
+
+SUBMISSION_FILENAME
+------------------------
+
+Per Default kann der Dateiname der abzugebenden Datei beliebig sein. Dies ist nur möglich, wenn genau eine Datei abgegeben wird. Sollen mehrere Dateien abgegeben werden, oder allgemein der Dateiname vorgegeben werden, kann dieser hier definiert werden. Die Angabe muss exakt der geforderten Datei, inkl. Dateiendung entsprechen.
+
+
+FORBID_LOOPS
+------------------------
+
+Sollen Aufgaben rekursiv gelöst werden, so kann mit *FORBID_LOOPS = TRUE* die Abgabe auf Schleifen durchsucht werden. Wird eine While- oder For-Schleife gefunden, wird der Test als FAIL bewertet und entsprechendes Feedback gegeben.
+
+
+ALLOW_LIBRARIES
+------------------------
+
+Per Default sind in der Abgabe nur Bibliotheken erlaubt, welche ebenfalls in der Beispielvorlage vorkommen. Dies dient zum einen der Sicherheit der Testmaschine und verhindert nicht kontrolliertbaren Code. Wird in der Abgabe eine Bibliothek gefunden, welche nicht in der Beispielvorlage vorkommt, so wird ein entsprechendes Feedback gegeben, in welchem die in der Vorlage vorkommenden Bibliotheken, als erlaubte Bibliotheken, aufgezählt werden. Optionale Bibliotheken können so bereits in der Vorlage definiert werden und werden somit ggf. im Feedback angezeigt, oder aber durch *ALLOW_LIBRARIES = x* geduldet werden. Solche Bibliotheken werden erlaubt, nicht jedoch im Feedback angezeigt. Dies ermöglicht zusätzliche, geduldete Lösungswege.
+
+
+
+C++ Rahmendatei
+==================================
+
+Neben der Musterlösung kann auch eine weitere C++ Rahmendatei existieren. Diese muss die Musterlösung mit einem *#include* direkt einbinden. Dadurch ist es möglich einzelne Funktionen und Objekte zu testen. Während des Tests wird die include-Anweisung der Musterlösung mit der der Studierendenlösung ausgetauscht.
 
 
 Quellen
