@@ -100,7 +100,7 @@ Folgend werden alle Konfigurationsmöglichkeiten aufgeführt. Mit einem kleinen 
     * `FORBID_LOOPS`_ = FALSE
 
 
-Detaillierte Beschreibung der Konfigurationen
+Testkonfigurationen
 =============================================
 
 
