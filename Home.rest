@@ -16,4 +16,5 @@ Ein OpenSubmit-System besteht aus folgenden Bestandteilen:
 
 Beide Teile können unabhängig voneinander arbeiten.
 Dieser OpenSubmit-Fork behandelt ausschließlich die Testmaschine, welche für die Module "Grundlagen der Informatik I und II" der "TU Chemnitz" angepasst und erweitert wurde. Ziel war die Bedienung und Weiterentwicklung zu vereinfachen, sowie die Sicherheit des Systems zu erhöhen.
-Informationen zum OpenSubmit-Server, bzw. allgemein zu OpenSubmit finden sich in der `offiziellen Dokumentation <http://docs.open-submit.org/en/latest/>`_
+Informationen zum OpenSubmit-Server, bzw. allgemein zu OpenSubmit finden sich in der `offiziellen Dokumentation <http://docs.open-submit.org/en/latest/>`_.
+
