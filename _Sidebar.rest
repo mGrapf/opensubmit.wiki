@@ -14,7 +14,7 @@
 
         `Konzept <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Konzept>`_
 
-        `Funktionen und Klassen <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Funktionen-und-Klassen>`_
+        `Funktionen und Klassen <https://github.com/mGrapf/opensubmit/wiki/test-skripte#funktionen-und-klassen>`_
 
         `Konfiguration <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Testkonfiguration>`_
 
