@@ -1,8 +1,4 @@
-### Das Wiki befindet sich aktuell in Bearbeitung! ###
-==========================================================
-*Updates aller 2 Tage - Ziel der Fertigstellung: 26.04.2021*
 
---------------
 
 .. image:: OpenSubmit_Aufbau.png
 
