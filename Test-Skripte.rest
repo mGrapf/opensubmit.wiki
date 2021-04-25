@@ -1,10 +1,15 @@
-Konzept des Vergleichstests
----------------------------
+Python-Skript
+------------------
 
     „Das automatisierte Testen wird in OpenSubmit von einem Python 3-Skript durchgeführt, welches für jede Aufgabe neu erstellt werden muss. Was dieses Skript tut, ist Ihnen überlassen - am Ende benötigt OpenSubmit nur einen Hinweis auf das Ergebnis. Allgemeine Aufgaben wie das Kompilieren und Ausführen von Code werden von Hilfsfunktionen unterstützt, die Sie in diesem Skript verwenden können.“ [#FN1]_
 
 
-Das Python-Skript gibt dem Anwender in der Testerstellung also viel Freiheit, aber ggf. auch viel Arbeit. Gerade für den Einstieg in OpenSubmit und den Aufbau erster Aufgaben kann dies eine große Hürde darstellen. Deshalb wurde, um das Erstellen von C++ Aufgaben zu vereinfachen und zu beschleunigen, ein einzelnes und universell einsetzbares Validator-Skript geschrieben und in OpenSubmit-Exec integriert. Dieses kann den von Studierenden abgegebenen C++ Code mit einer Vorlage vergleichen. Eine Aufgabe kann somit ohne spezifischem Python-Skript erstellt werden. Gerade für Tutoren ohne Python-Kenntnisse wird dadurch die Aufgabenerstellung stark erleichtert. Die Option der spezifische Aufgabenerstellung mit Validatorskript bleibt aber weiterhin gegeben.
+
+
+C++ Vergleichstest
+---------------------------
+
+Das Python-Skript gibt dem Anwender in der Testerstellung viel Freiheit, aber ggf. auch viel Arbeit. Gerade für den Einstieg in OpenSubmit und den Aufbau erster Aufgaben kann dies eine große Hürde darstellen. Deshalb wurde, um das Erstellen von C++ Aufgaben zu vereinfachen und zu beschleunigen, ein einzelnes und universell einsetzbares Validator-Skript geschrieben und in OpenSubmit-Exec integriert. Dieses kann den von Studierenden abgegebenen C++ Code mit einer Vorlage vergleichen. Eine Aufgabe kann somit ohne spezifischem Python-Skript erstellt werden. Gerade für Tutoren ohne Python-Kenntnisse wird dadurch die Aufgabenerstellung stark erleichtert. Die Option der spezifische Aufgabenerstellung mit Validatorskript bleibt aber weiterhin gegeben.
 
 Die Testkonfiguration wird direkt im Programmcode der C++ Beispieldatei definiert. Dies erfolgt innerhalb eines zusammenhängenden Kommentars, in welchem durch die fest definierten Kommandos „[CONFIG]” und „;EOF” die gesamte Testkonfiguration geschrieben wird. So wird das Anlegen unnötig vieler Dateien verhindert und die Musterlösung kann weiterhin auch eigenständig kompiliert und ausgeführt werden.
 
@@ -34,9 +39,7 @@ Ein Beispiel einer Vorlage könnte bei einer Aufgabe „dec_to_bin“ in C++ wie
 
 
 
-Quellen
-^^^^^^^^^
-.. [#FN1] http://docs.open-submit.org/en/latest/teacher.html#automated-testing-of-submissions
+
 
 
 Der C++ Vergleichstest führt im Grunde nacheinander eine Musterlösung und eine Studentenabgabe aus und vergleicht deren Ausgabe.
@@ -217,3 +220,6 @@ Ehemals: " group_words"
 Werden Wörter gruppiert, so werden folgende Zeichenoptionen nur den entsprechenden Wörtern zugeordnet. Die Gruppierung ist, wie bei Zeilen, beim Überspringen von Wörtern, oder bei zufälliger Reihenfolge von Wörtern, automatisch aktiv.
 
 
+Quellen
+^^^^^^^^^
+.. [#FN1] http://docs.open-submit.org/en/latest/teacher.html#automated-testing-of-submissions
