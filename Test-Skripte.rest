@@ -79,7 +79,7 @@ Der C++ Vergleichstest führt im Grunde nacheinander eine Musterlösung und eine
 
 Eine Testkonfiguration definiert weitere Einstellungen, wie die Testeingaben und wird direkt in der C++ Datei als Kommentar geschrieben. So wird das Anlegen unnötig vieler Dateien verhindert und die Musterlösung kann weiterhin auch eigenständig kompiliert und ausgeführt werden. Sie wird mit ``[CONFIG]`` eingeleitet und mit ``;EOF`` beendet.
 
-Test von Funktionen und Klassen
+Funktionen und Klassen
 ================================
 
 Um Funktionen und Klassen etc. zu testen, kann neben der Musterlösung auch eine weitere C++ Rahmendatei existieren. Diese muss die Musterlösung mit einem *#include* direkt einbinden. Zunächst ein Beispiel einer einer Aufgabe, in der ausschließlich eine Funktion geschrieben werden soll, die eine übergebene Zahl verdoppelt zurück gibt. Eigene Programmausgaben sollen nicht getätigt werden.
