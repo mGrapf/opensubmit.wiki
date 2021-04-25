@@ -3,12 +3,42 @@ Python-Skript
 
     „Das automatisierte Testen wird in OpenSubmit von einem Python 3-Skript durchgeführt, welches für jede Aufgabe neu erstellt werden muss. Was dieses Skript tut, ist Ihnen überlassen - am Ende benötigt OpenSubmit nur einen Hinweis auf das Ergebnis. Allgemeine Aufgaben wie das Kompilieren und Ausführen von Code werden von Hilfsfunktionen unterstützt, die Sie in diesem Skript verwenden können.“ [#FN1]_
 
+Ein Python-Skript einer Aufgabe, in der eine Dezimalzahl in eine Binärzahl umzuwandeln ist, könnte wie folgt aussehen:
+
+.. code-block:: python
+
+ from opensubmitexec.exceptions import TerminationException
+ 
+ test_cases = [
+     ['0', '0'],
+     ['1', '1'],
+     ['9', '1001'],
+     ['15', '1111']
+ ]
+ 
+ def validate(job):
+     ob.run_compiler(compiler=GPP, inputs=['dec_to_bin.cpp'], output='dec_to_bin')
+     for std_input, expected_output in test_cases:
+         running = job.spawn_program('./dec_to_bin')
+         running.sendline(std_input)
+         try:
+             running.expect(expected_output, timeout=1)
+         except TerminationException:
+             job.send_fail_result("We expected {0} as output for the input {1}.".format(expected_output, std_input), "wrong output")
+             return
+         else:
+             running.expect_end()
+     job.send_pass_result("Everything worked fine!", "Student seems to be capable.")
+ 
 Auf eine Konkrete Anleitung der Verwendung des Python-Skripts wird hier verzichtet und stattdessen auf die `OpenSubmit Dokumentation <http://docs.open-submit.org/en/latest/teacher.html#how-to-write-a-test-script>`_ verwiesen. Neben dem Vorteil der völligen Freiheit in der Testerstellung hat die Verwendung des Python-Skripts aber auch Nachteile:
+
 * Python-Kenntnisse sind zwingend notwendig, auch wenn Python in der Lehre keine Verwendung findet.
-* Die Kontrolle der Programmausgabe ist besonders bei reinen "Input-Output-Aufgaben" sehr aufwendig.
+
+* Die Kontrolle der Programmausgabe ist besonders bei reinen "Input-Output-Aufgaben" sehr aufwendig. Im gezeigten Beispiel würde ein abgegebener Code, welcher ein ``cout << 1111001;`` enthält, bereits als Bestanden bewertet werden.
+
 * Zufällige Programmeingaben sind quasi nicht möglich.
 
-Deshalb wurde für die Module "Grundlagen der Informatik I und II" ein C++ Vergleichsskript entwickelt.
+Deshalb wurde für C++ ein Vergleichsskript entwickelt.
 
 C++ Vergleichstest
 ---------------------------
