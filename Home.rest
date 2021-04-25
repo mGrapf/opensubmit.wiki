@@ -25,14 +25,14 @@ Folgende Punkte wurden im Vergleich zum Hauptprojekt verändert und werden im Wi
 1. `Test-Skripte <https://github.com/mGrapf/opensubmit/wiki/test-skripte>`_
   * Universes `C++ Vergleichsskript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
 
-2. 'Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
+2. `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
   * Der C++ Vergleichstest wurde integriert
   * Vereinfachen der lokalen Tests
   * Testausführung als anderer Nutzer (mit eingeschränkten Berechtigungen)
   * Dauerausführung für den Livebetrieb
   * Optionen in der Erstellung der Konfiguration erweitert
 
-3. `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>_: 
+3. `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_: 
   * Neuer Executor integriert
   * Mehr Konfigurationsmöglichkeiten:
     * Update des Executors
