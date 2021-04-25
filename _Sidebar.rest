@@ -8,9 +8,9 @@
 
 - `Test-Skripte <https://github.com/mGrapf/opensubmit/wiki/test-skripte>`_
 
-    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
-
     `Python-Skript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#python-skript>`_
+    
+    `C++ Vergleichstest <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
 
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
