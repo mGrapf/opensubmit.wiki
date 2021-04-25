@@ -14,7 +14,7 @@
 
         `Testkonfigurationen <https://github.com/mGrapf/opensubmit/wiki/test-skripte#Testkonfigurationen>`_
 
-        `C++ Rahmendatei<https://github.com/mGrapf/opensubmit/wiki/test-skripte#C_Rahmendatei>`_
+        `C++ Rahmendatei<https://github.com/mGrapf/opensubmit/wiki/test-skripte#C++Rahmendatei>`_
 
 
 - `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
