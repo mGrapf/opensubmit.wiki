@@ -34,7 +34,8 @@ Folgende Punkte wurden im Vergleich zum Hauptprojekt verändert und werden im Wi
 
 3. `Testmaschine <https://github.com/mGrapf/opensubmit/wiki/Testmaschine>`_: 
   * Neuer Executor integriert
-  * Mehr Konfigurationsmöglichkeiten:
-    * Update des Executors
-    * Vergabe von ID und Secret
+  * Mehr Konfigurationsmöglichkeiten
+
+    - Update des Executors
+    - Vergabe von ID und Secret
   * ARM-Variante
