@@ -19,7 +19,7 @@ Informationen zum OpenSubmit-Server, bzw. allgemein zu OpenSubmit finden sich in
 Folgende Punkte wurden im Vergleich zum Hauptprojekt verändert und werden im Wiki beschrieben:
 
 1. `Test-Skripte <https://github.com/mGrapf/opensubmit/wiki/test-skripte>`_
-  * Universes `C++ Vergleichsskript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#cpp_vergleichstest>`_
+  * Universes `C++ Vergleichsskript <https://github.com/mGrapf/opensubmit/wiki/test-skripte#vergleichstest>`_
 
 2. `Executor <https://github.com/mGrapf/opensubmit/wiki/Executor>`_
   * Der C++ Vergleichstest wurde integriert
