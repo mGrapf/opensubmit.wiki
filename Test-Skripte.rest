@@ -224,7 +224,7 @@ Bei vielen Aufgaben hat die Groß-/Kleinschreibung keine Relevanz. Um unbedeuten
 COMPARE_NUMBERS
 ---------------
 
-Manchmal wird in der Ausgabe, wie im gezeigten Beispiel, nur eine Folge von Zahlen verlangt. Um zusätzliche Zeichen zu ignorieren, können nur Zahlen miteinander verglichen. Dies bedeutet, es werden intern alle Zeichen, außer den Zeichen „-0123456789”, vor dem Vergleich aus Muster- und Kontrollstring entfernt.
+Manchmal wird in der Ausgabe, wie im gezeigten Beispiel, nur eine Folge von Zahlen verlangt. Um zusätzliche Zeichen zu ignorieren, können nur Zahlen miteinander verglichen. Dies bedeutet, es werden intern alle Zeichen, außer den Zeichen „0123456789”, vor dem Vergleich aus Muster- und Kontrollstring entfernt. Achtung: Dies bedeutet, es werden Punkte und Vorzeichen ebenfalls entfernt!
 
 COMPARE_LETTERS
 ---------------
