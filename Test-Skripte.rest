@@ -131,7 +131,8 @@ Alle weiteren Einstellungen für den Test einer Aufgabe werden als Kommentar in 
     * `REPLACE`_ =
     * `COMPARE_WHITESPACES`_ = FALSE
     * `COMPARE_CASE_INSENSITIVE`_ = FALSE
-    * `COMPARE_ONLY_NUMBERS`_ = FALSE
+    * `COMPARE_NUMBERS`_ = FALSE
+    * `COMPARE_LETTERS`_ = FALSE
     * `SKIP_FIRST_LINES`_ = FALSE
     * `SKIP_LINES`_ = FALSE
     * `SKIP_WORDS`_ = FALSE
@@ -220,11 +221,15 @@ COMPARE_CASE_INSENSITIVE
 Bei vielen Aufgaben hat die Groß-/Kleinschreibung keine Relevanz. Um unbedeutenden Fehlern durch kleine Unterschiede im Vergleich vorzubeugen, kann der Vergleich dieser deaktiviert werden.
 
 
-COMPARE_ONLY_NUMBERS
-------------------------
+COMPARE_NUMBERS
+---------------
 
 Manchmal wird in der Ausgabe, wie im gezeigten Beispiel, nur eine Folge von Zahlen verlangt. Um zusätzliche Zeichen zu ignorieren, können nur Zahlen miteinander verglichen. Dies bedeutet, es werden intern alle Zeichen, außer den Zeichen „-0123456789”, vor dem Vergleich aus Muster- und Kontrollstring entfernt.
 
+COMPARE_LETTERS
+---------------
+
+Um nur Buchstaben (ohne Umlaute etc.) miteinander zu vergleichen, können alle sonstigen Zeichen entfernt werden. COMPARE_LETTERS kann mit COMPARE_NUMBERS kombiniert werden um somit alle sonstigen Zeichen zu entfernen.
 
 SKIP_FIRST_LINES
 ------------------------
